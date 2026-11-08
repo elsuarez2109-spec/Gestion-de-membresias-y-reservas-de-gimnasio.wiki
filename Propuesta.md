@@ -4,11 +4,6 @@
 ### -Planes de membresía (basico, pro, grupal) cada uno con distintos beneficios.
 ### -Beneficios adicionales a las membresías, el cual cambia el costo total
 
-#### Alcance:
-
-
-
-#### Requisitos:
 
 
 
