@@ -1,4 +1,5 @@
 Requisitos Funcionales 
+
 RF01 - El sistema debe permitir el registro e inicio de sesión de usuarios, diferenciando estrictamente entre roles de Administrador, Instructor y Cliente.
 
 RF02 - El sistema debe permitir al Administrador crear y editar tipos de planes base y beneficios adicionales , estableciendo el costo y los permisos asociados.
