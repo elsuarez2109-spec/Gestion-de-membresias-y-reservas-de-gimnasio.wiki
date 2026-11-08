@@ -19,6 +19,8 @@ RF08 - El sistema debe registrar automáticamente una infracción al cliente si 
 RF09 - El sistema debe bloquear automáticamente la capacidad de reserva de un cliente si acumula un límite predefinido de infracciones activas.
 Requisitos no funciones.
 
+Requisitos no funcionales
+
 RNF01 -El sistema se diseñará bajo un enfoque de monolito modular, separando lógicamente los dominios de Usuarios, Facturación y Reservas dentro del mismo código base para facilitar el mantenimiento y despliegue.
 
 RNF02 - Las operaciones críticas, específicamente la reserva de clases y el cálculo del siguiente en la lista de espera, deben ejecutarse en un tiempo máximo de 2 segundos.
