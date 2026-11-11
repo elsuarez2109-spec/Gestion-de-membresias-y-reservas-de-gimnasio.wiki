@@ -54,7 +54,40 @@ Desventajas:
 - Si dos políticas aplican al mismo evento, hay que definir como se combinan los resultados.
 
 Relación con principios SOLID:
-- Con la O, una política nueva no modifica el codigo existente
+- Con la O, una política nueva no modifica el código existente
 - Con la S, cada política tiene una sola regla.
 - Con la D, GestorPoliticas depende de la abstracción PoliticaCobro
 - Con la I, se cumple si la interfaz es mínima, si se llena de métodos se pierde.
+
+# Observer
+
+Problema: Cuando se libera un cupo hay que avisar y asignar al primer cliente en la lista de espera
+
+Descripcion: Es un patron de comportamiento que cuando un objeto principal cambia de estado, notifica automaticamente a todos los objetos dependientes
+
+Correspondencia: 
+- Subjects: SujetoCupo(Interface)
+- ConcreteSubject: ClaseGrupal
+- Observer: ObservadorCupo(Interface)
+- ConcreteObserver: AsignadorListaEspera
+- ConcreteObserver: NotificadorConsola, NotificadorGUI
+- Evento: EventoCupo
+
+Alternativa: Se considero hacer una llamada directa a ClaseGrupal invocando asignador y notificador, pero se descarto ya que ClaseGrupal acopla a cada reacción y tocaría editarla cada vez que se añade un canal de notificación nuevo
+
+Ventajas: 
+- ClaseGrupal no sabe quien reacciona ni cuantos son
+- Un canal de aviso de notificación nuevo es una nueva clase
+- Cada observador se prueba por separado
+
+Desventajas:
+- El orden no esta garantizado, hay que resolverlo con un diseño explicito
+- Un observador que falla puede afectar a los demas
+- La notificacion es sincrona, un observador lento retrasa la cancelación
+
+Relación con principios SOLID: 
+- Con la O, se agrega NotificadorCorreo sin modificar ClaseGrupal
+- Con la D, ClaseGrupal depende de la interfaz Observador
+- Con la S, ClaseGrupal gestiona el cupo
+- Con la I, ObservadorCupo tiene un solo método
+- Con la L, cualquier observador debe poder sustituir a otro
