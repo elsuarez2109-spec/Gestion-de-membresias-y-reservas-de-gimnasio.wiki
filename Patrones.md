@@ -28,3 +28,33 @@ Relación con principios SOLID:
 - Con la S, cada decorador tiene una sola razón de cambio que de su beneficio.
 - Con la L, BeneficioDecorator debe poder usarse donde se espera un plan.
 - Con la D, el cliente depende de la interfaz plan no de clases concretas.
+
+#Strategy
+
+Problema: Políticas de cobro y penalización que deben cambiar sin tocar el código existente
+
+Descripción: Es un patrón de diseño de comportamiento que define una familia de algoritmos y los encapsula cada uno en una clase, sirve para evitar el código espagueti, es decir, cadenas de if else.
+
+Correspondencia: 
+- Strategy= PoliticaCobro(interfaz)
+- ConcrerteStrategy= CancelacionTardiaPolitica, NoAsistenciaPolitica, PlanVencidoPolitica, TarifaEstudiantePolitica
+- Context= GestorPoliticas
+- Datos del contexto= ContextoCobro, ResultadoCobro
+
+Alternativa: Se considero usar if/else, pero se descarto usando tipo de política, ya que cada política nueva edita el método central, viola Open/Close y vuelve el método difícil de depurar.
+
+Ventajas: 
+- Cada regla es una clase pequeña que se prueba por separado con pruebas unitarias.
+- Se evita los condicionales extensos.
+- Una política nueva es una clase nueva y no toca GestorPoliticas
+
+Desventajas:
+- Hay mas clases que con un if/else simple
+- Alguien debe decidir que políticas se aplican y en cual orden, y esa decisión puede volver a ser un condicional.
+- Si dos políticas aplican al mismo evento, hay que definir como se combinan los resultados.
+
+Relación con principios SOLID:
+- Con la O, una política nueva no modifica el codigo existente
+- Con la S, cada política tiene una sola regla.
+- Con la D, GestorPoliticas depende de la abstracción PoliticaCobro
+- Con la I, se cumple si la interfaz es mínima, si se llena de métodos se pierde.
