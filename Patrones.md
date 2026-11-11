@@ -5,7 +5,7 @@ Problema: El costo del plan cambia según los beneficios adicionales elegidos
 Descripción: Es un patrón de diseño estructural añade nuevas funcionalidades dinámicas a un objeto.
 
 Correspondencia: 
-- Component= Plan(interfaz)
+- Component= Plan(interface)
 - ConcreteComponent = PlanBasico, PlanPro, PlanFamiliar, PlanEstudiante 
 - Decorator= BeneficioDecorator(clase abstracta)
 - ConcreteDecorator= SpaDecorator, EntrenadorPersonalDecorator, InvitadoDecorator, SaunaDecorator
@@ -36,7 +36,7 @@ Problema: Políticas de cobro y penalización que deben cambiar sin tocar el có
 Descripción: Es un patrón de diseño de comportamiento que define una familia de algoritmos y los encapsula cada uno en una clase, sirve para evitar el código espagueti, es decir, cadenas de if else.
 
 Correspondencia: 
-- Strategy= PoliticaCobro(interfaz)
+- Strategy= PoliticaCobro(interface)
 - ConcrerteStrategy= CancelacionTardiaPolitica, NoAsistenciaPolitica, PlanVencidoPolitica, TarifaEstudiantePolitica
 - Context= GestorPoliticas
 - Datos del contexto= ContextoCobro, ResultadoCobro
