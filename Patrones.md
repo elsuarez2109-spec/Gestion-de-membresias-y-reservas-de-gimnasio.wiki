@@ -29,7 +29,7 @@ Relación con principios SOLID:
 - Con la L, BeneficioDecorator debe poder usarse donde se espera un plan.
 - Con la D, el cliente depende de la interfaz plan no de clases concretas.
 
-#Strategy
+# Strategy
 
 Problema: Políticas de cobro y penalización que deben cambiar sin tocar el código existente
 
