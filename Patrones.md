@@ -13,11 +13,13 @@ Correspondencia:
 
 Alternativa: Se considero una lista de beneficios dentro del plan, se descarto debido a que el patrón de diseño decorator modifica el comportamiento que no solo calcula el total, sino da permisos y cambiar la descripción del plan o beneficio.
 
-Ventajas: -Cualquier tipo de combinación de beneficios se logra armar en tiempo de ejecución, sin una clase por combinación .
+Ventajas: 
+- Cualquier tipo de combinación de beneficios se logra armar en tiempo de ejecución, sin una clase por combinación .
 - Un beneficio nuevo es una clase nueva y no toca las existentes.
 - Cada beneficio encapsula su propio costo y descripción.
 
-Desventajas: -Muchas clases pequeñas 
+Desventajas: 
+- Muchas clases pequeñas 
 - Depurar es mas incomodo por que hay que recorrer la cadena de delegaciones.
 - El orden de las capas pueden importar si algún decorador modifica un resultado.
 
