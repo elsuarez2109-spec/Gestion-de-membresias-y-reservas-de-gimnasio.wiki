@@ -94,16 +94,29 @@ Relación con principios SOLID:
 
 # Factory Method
 
-- Problema: Crear planes base (básico, pro, familiar, estudiante) y usuarios por rol
+Problema: Crear planes base (básico, pro, familiar, estudiante) y usuarios por rol
 
-- Descripcion: Es un patrón de diseño que delega la creación de objetos a una clase o metodo "fabrica" en lugar de instanciarlos directamente con un new, lo cual permite decidir en que momento de la ejecucion crear el objeto 
+Descripción: Es un patrón de diseño que delega la creación de objetos a una clase o método "fabrica" en lugar de instanciarlos directamente con un new, lo cual permite decidir en que momento de la ejecución crear el objeto 
 
-- Correspondencia: 
+Correspondencia: 
+- Product: Usuario/Plan
+- ConcreteProduct: Administrador, Instructor, Cliente
+- Creator: UsuarioFactory, PlanFactory
+- Client: AutenticacionService, GimnasioFacade
 
-- Alternativa: 
+Alternativa: Se considero usar constructores públicos usando Switch en cada pantalla, pero se descarto ya que el Switch aparece en varios sitios y un plan nuevo obliga a cambiarlos todos 
 
-- Ventajas: 
+Ventajas: 
+- La lógica del producto esta en un solo lugar
+- La consola y la GUI no dependen de clases concretas
+- Se pueden validar los datos al crear
 
-- Desventajas: 
+Desventajas: 
+- Si la fabrica crece, puede acumular responsabilidades
+- Con un Switch interno, la misma fabrica viola el Open/Close ya que cada tipo nuevo obliga la edición
+- A veces agrega capas extra para cosas que se pueden hacer con un new
 
-Relacion con principios SOLID: 
+Relación con principios SOLID: 
+- Con la D, los clientes piden un Plan o un Usuario y no conocen las clases concretas
+- Con la O, solo se cumple con el registro
+- Con la S, ya que separa como se crea de como se usa un objeto
