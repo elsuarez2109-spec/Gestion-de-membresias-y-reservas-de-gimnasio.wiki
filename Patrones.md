@@ -91,3 +91,19 @@ Relación con principios SOLID:
 - Con la S, ClaseGrupal gestiona el cupo
 - Con la I, ObservadorCupo tiene un solo método
 - Con la L, cualquier observador debe poder sustituir a otro
+
+# Factory Method
+
+- Problema: Crear planes base (básico, pro, familiar, estudiante) y usuarios por rol
+
+- Descripcion: Es un patrón de diseño que delega la creación de objetos a una clase o metodo "fabrica" en lugar de instanciarlos directamente con un new, lo cual permite decidir en que momento de la ejecucion crear el objeto 
+
+- Correspondencia: 
+
+- Alternativa: 
+
+- Ventajas: 
+
+- Desventajas: 
+
+Relacion con principios SOLID: 
