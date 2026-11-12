@@ -120,3 +120,19 @@ Relación con principios SOLID:
 - Con la D, los clientes piden un Plan o un Usuario y no conocen las clases concretas
 - Con la O, solo se cumple con el registro
 - Con la S, ya que separa como se crea de como se usa un objeto
+
+# Facade
+
+Problema: La consola y la GUI deben usar el mismo núcleo usando una sola entrada
+
+Descripción:
+
+Correspondencia:
+
+Alternativa:
+
+Ventajas: 
+
+Desventajas:
+
+Relación con principios SOLID: 
