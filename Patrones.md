@@ -125,14 +125,28 @@ Relación con principios SOLID:
 
 Problema: La consola y la GUI deben usar el mismo núcleo usando una sola entrada
 
-Descripción:
+Descripción: Es un patrón de diseño estructural que proporciona una interfaz única para interactuar con un componente compuesto por clases o librerías
 
-Correspondencia:
+Correspondencia: 
+- Facade: GimnasioFacade
+- Componentes: AutenticacionServivce, ReservaService, FacturacionService, SesionManager
+- Clientes: ConsolaApp, VentanaPrincipal
 
-Alternativa:
+Alternativa: Se considero usar un controlador por pantalla, pero se descarto ya que no resuelve que dos interfaces compartan la misma base de funcionamiento
 
 Ventajas: 
+- La consola y la GUI comparten exactamente la misma base de funcionamiento
+- La validación del token vive en un solo lugar
+- Los módulos pueden cambiar internamente sin romper las interfaces
+- Se puede probar el sistema completo sin interfaz
 
 Desventajas:
+- Si crece sin control, se vuelve un God Object con decenas de métodos
+- Si le entra lógica de negocio, deja de ser fachada y viola responsabilidad única
+- No impide que alguien se salte la fachada y llame directo a un servicio 
+- Puede ocultar demasiado y dificultar la depuración
 
 Relación con principios SOLID: 
+- Con la S, la fachada solo controla, y al lógica vive en los módulos. Si se le agrega lógica, esto se pierde
+- Con la D, las interfaces dependen de la fachada y no de los servicios internos
+- Con la I, cada UI vive en una fachada pequeña y coherente, no los métodos internos de todos los modulo 
