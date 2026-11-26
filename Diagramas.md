@@ -4,4 +4,11 @@ Observer
 <img width="849" height="646" alt="image" src="https://github.com/user-attachments/assets/2727bbb0-823a-4590-8b33-62f1958f2eec" />
 Strategy
 <img width="832" height="618" alt="image" src="https://github.com/user-attachments/assets/b3f039c2-15b3-4772-952e-5567cc8f3975" />
+Factory Simple
+<img width="1056" height="798" alt="Captura de pantalla 2026-11-25 191947" src="https://github.com/user-attachments/assets/db13c05c-30d2-4f43-a597-0a7110ee83e3" />
+Factory Method
+<img width="767" height="823" alt="Captura de pantalla 2026-11-25 220808" src="https://github.com/user-attachments/assets/a8f08614-7fd1-4147-a934-664dfcf65f74" />
+Decorator
+<img width="726" height="778" alt="Captura de pantalla 2026-11-25 213054" src="https://github.com/user-attachments/assets/823fffe5-5906-41a5-bf8a-ac731accbdc9" />
+
 
