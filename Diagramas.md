@@ -13,7 +13,8 @@
 # Facade 
 <img width="860" height="677" alt="image" src="https://github.com/user-attachments/assets/bb34b12e-5953-407a-98ff-eebee1641799" />
 #Secuencia 
-<img width="751" height="522" alt="image" src="https://github.com/user-attachments/assets/8916bd35-b561-4a22-93cf-2cfd56445cb0" />
+
+<img width="1229" height="724" alt="image" src="https://github.com/user-attachments/assets/8bd96f16-ff2b-480d-a797-00d8f227bacb" />
 
 
 
