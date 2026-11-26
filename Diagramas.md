@@ -12,6 +12,8 @@
 <img width="726" height="778" alt="Captura de pantalla 2026-11-25 213054" src="https://github.com/user-attachments/assets/823fffe5-5906-41a5-bf8a-ac731accbdc9" />
 # Facade 
 <img width="860" height="677" alt="image" src="https://github.com/user-attachments/assets/bb34b12e-5953-407a-98ff-eebee1641799" />
+#Secuencia 
+<img width="751" height="522" alt="image" src="https://github.com/user-attachments/assets/8916bd35-b561-4a22-93cf-2cfd56445cb0" />
 
 
 
